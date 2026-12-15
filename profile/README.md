@@ -20,7 +20,7 @@ brew install --cask samhqapp/tap/hushpen
 brew install --cask samhqapp/tap/macpowertoys
 ```
 
-**[Switch](https://github.com/samhqapp/switch)**: switch between AI subscription accounts on your Mac and keep your conversations.
+**[Switch](https://github.com/samhqapp/switch)**: coding accounts and usage in your Mac's menu bar, with your work and personal logins for each coding tool.
 
 ## Open source
 
